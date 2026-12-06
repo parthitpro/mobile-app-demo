@@ -196,3 +196,73 @@ body {
   -moz-box-shadow: 0px 0px 5px 5px #0099e0;
   box-shadow: 0px 0px 5px 5px #0099e0;
 }
+
+/* Light mode overrides for Viren's Khakhra */
+main .bg-gray-900 { background-color: #ffffff !important; }
+main .bg-gray-950 { background-color: #f5f5f4 !important; }
+main .border-gray-800 { border-color: #e7e5e4 !important; }
+main .text-white { color: #111827 !important; }
+main .text-gray-300 { color: #374151 !important; }
+main .text-gray-400 { color: #6b7280 !important; }
+main .bg-emerald-600,
+main .bg-emerald-600 span { color: #ffffff !important; background-color: #059669 !important; }
+main .bg-rose-600,
+main .bg-rose-600 span { color: #ffffff !important; background-color: #e11d48 !important; }
+main .bg-amber-500 { background-color: #f59e0b !important; color: #111827 !important; }
+
+/* Animations & Warm Saffron/Emerald Polish for Viren's Khakhra */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main > * {
+  animation: fadeSlideUp 0.28s ease-out both;
+}
+
+main button,
+main a {
+  transition: transform 0.14s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+main button:active,
+main a:active {
+  transform: scale(0.97);
+}
+
+main .rounded-2xl {
+  box-shadow: 0 2px 10px -2px rgba(24, 24, 27, 0.05);
+}
+
+header {
+  background: linear-gradient(135deg, #fffbeb 0%, #ffffff 65%, #ecfdf5 100%) !important;
+}
+
+/* Extra vibrant colors */
+main {
+  background: linear-gradient(180deg, #fffbeb 0%, #f8fafc 45%, #ecfdf5 100%) !important;
+}
+
+main .grid > .rounded-2xl:nth-child(1) { border-left: 4px solid #f59e0b !important; }
+main .grid > .rounded-2xl:nth-child(2) { border-left: 4px solid #10b981 !important; }
+main .grid > .rounded-2xl:nth-child(3) { border-left: 4px solid #3b82f6 !important; }
+main .grid > .rounded-2xl:nth-child(4) { border-left: 4px solid #f43f5e !important; }
+
+main .bg-gray-800,
+main .bg-gray-800 span { color: #ffffff !important; }
+
+@media print {
+  nav, header, button, input[type="date"] {
+    display: none !important;
+  }
+  body, main {
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+}
