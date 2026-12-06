@@ -32,6 +32,7 @@ jobs:
 
       - name: Setup Capacitor 5 Android & build APK
         run: |
+          npm uninstall capacitor-dark-mode --legacy-peer-deps || true
           npm install @capacitor/core@5 @capacitor/cli@5 @capacitor/android@5 --legacy-peer-deps
           npx cap add android || true
           npx cap sync android
